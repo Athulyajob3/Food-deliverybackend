@@ -1,0 +1,261 @@
+ {
+  "foods": [
+    {
+      "id": 1,
+      "name": "Food 1",
+      "price": 120,
+      "description": "Delicious food item 1",
+      "image": "http://localhost:5000/food_1.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 2,
+      "name": "Food 2",
+      "price": 150,
+      "description": "Delicious food item 2",
+      "image": "http://localhost:5000/food_2.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 3,
+      "name": "Food 3",
+      "price": 180,
+      "description": "Delicious food item 3",
+      "image": "http://localhost:5000/food_3.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 4,
+      "name": "Food 4",
+      "price": 200,
+      "description": "Delicious food item 4",
+      "image": "http://localhost:5000/food_4.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 5,
+      "name": "Food 5",
+      "price": 90,
+      "description": "Delicious food item 5",
+      "image": "http://localhost:5000/food_5.png",
+      "category": "Snacks"
+    },
+    {
+      "id": 6,
+      "name": "Food 6",
+      "price": 130,
+      "description": "Delicious food item 6",
+      "image": "http://localhost:5000/food_6.png",
+      "category": "Snacks"
+    },
+    {
+      "id": 7,
+      "name": "Food 7",
+      "price": 175,
+      "description": "Delicious food item 7",
+      "image": "http://localhost:5000/food_7.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 8,
+      "name": "Food 8",
+      "price": 140,
+      "description": "Delicious food item 8",
+      "image": "http://localhost:5000/food_8.png",
+      "category": "Breakfast"
+    },
+    {
+      "id": 9,
+      "name": "Food 9",
+      "price": 110,
+      "description": "Delicious food item 9",
+      "image": "http://localhost:5000/food_9.png",
+      "category": "Breakfast"
+    },
+    {
+      "id": 10,
+      "name": "Food 10",
+      "price": 95,
+      "description": "Delicious food item 10",
+      "image": "http://localhost:5000/food_10.png",
+      "category": "Drinks"
+    },
+    {
+      "id": 11,
+      "name": "Food 11",
+      "price": 160,
+      "description": "Delicious food item 11",
+      "image": "http://localhost:5000/food_11.png",
+      "category": "Drinks"
+    },
+    {
+      "id": 12,
+      "name": "Food 12",
+      "price": 210,
+      "description": "Delicious food item 12",
+      "image": "http://localhost:5000/food_12.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 13,
+      "name": "Food 13",
+      "price": 100,
+      "description": "Delicious food item 13",
+      "image": "http://localhost:5000/food_13.png",
+      "category": "Snacks"
+    },
+    {
+      "id": 14,
+      "name": "Food 14",
+      "price": 135,
+      "description": "Delicious food item 14",
+      "image": "http://localhost:5000/food_14.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 15,
+      "name": "Food 15",
+      "price": 220,
+      "description": "Delicious food item 15",
+      "image": "http://localhost:5000/food_15.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 16,
+      "name": "Food 16",
+      "price": 150,
+      "description": "Delicious food item 16",
+      "image": "http://localhost:5000/food_16.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 17,
+      "name": "Food 17",
+      "price": 125,
+      "description": "Delicious food item 17",
+      "image": "http://localhost:5000/food_17.png",
+      "category": "Snacks"
+    },
+    {
+      "id": 18,
+      "name": "Food 18",
+      "price": 200,
+      "description": "Delicious food item 18",
+      "image": "http://localhost:5000/food_18.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 19,
+      "name": "Food 19",
+      "price": 115,
+      "description": "Delicious food item 19",
+      "image": "http://localhost:5000/food_19.png",
+      "category": "Breakfast"
+    },
+    {
+      "id": 20,
+      "name": "Food 20",
+      "price": 185,
+      "description": "Delicious food item 20",
+      "image": "http://localhost:5000/food_20.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 21,
+      "name": "Food 21",
+      "price": 145,
+      "description": "Delicious food item 21",
+      "image": "http://localhost:5000/food_21.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 22,
+      "name": "Food 22",
+      "price": 125,
+      "description": "Delicious food item 22",
+      "image": "http://localhost:5000/food_22.png",
+      "category": "Snacks"
+    },
+    {
+      "id": 23,
+      "name": "Food 23",
+      "price": 205,
+      "description": "Delicious food item 23",
+      "image": "http://localhost:5000/food_23.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 24,
+      "name": "Food 24",
+      "price": 135,
+      "description": "Delicious food item 24",
+      "image": "http://localhost:5000/food_24.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 25,
+      "name": "Food 25",
+      "price": 95,
+      "description": "Delicious food item 25",
+      "image": "http://localhost:5000/food_25.png",
+      "category": "Breakfast"
+    },
+    {
+      "id": 26,
+      "name": "Food 26",
+      "price": 175,
+      "description": "Delicious food item 26",
+      "image": "http://localhost:5000/food_26.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 27,
+      "name": "Food 27",
+      "price": 120,
+      "description": "Delicious food item 27",
+      "image": "http://localhost:5000/food_27.png",
+      "category": "Lunch"
+    },
+    {
+      "id": 28,
+      "name": "Food 28",
+      "price": 150,
+      "description": "Delicious food item 28",
+      "image": "http://localhost:5000/food_28.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 29,
+      "name": "Food 29",
+      "price": 130,
+      "description": "Delicious food item 29",
+      "image": "http://localhost:5000/food_29.png",
+      "category": "Snacks"
+    },
+    {
+      "id": 30,
+      "name": "Food 30",
+      "price": 190,
+      "description": "Delicious food item 30",
+      "image": "http://localhost:5000/food_30.png",
+      "category": "Dinner"
+    },
+    {
+      "id": 31,
+      "name": "Food 31",
+      "price": 115,
+      "description": "Delicious food item 31",
+      "image": "http://localhost:5000/food_31.png",
+      "category": "Breakfast"
+    },
+    {
+      "id": 32,
+      "name": "Food 32",
+      "price": 210,
+      "description": "Delicious food item 32",
+      "image": "http://localhost:5000/food_32.png",
+      "category": "Dinner"
+    }
+  ]
+}
+
